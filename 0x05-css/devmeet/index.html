@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevMeet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page__header">
+      <nav class="nav" aria-label="Main">
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#speakers">Speakers</a>
+        <a class="nav__link" href="#schedule">Schedule</a>
+      </nav>
+    </header>
+
+    <main class="page__main">
+      <section class="hero">
+        <h1 class="hero__title">Meet. Learn. Build.</h1>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>DevMeet is a one-day meetup for new developers.</p>
+        <p><a href="register.html">Register for DevMeet</a></p>
+      </section>
+
+      <section id="speakers">
+        <h2>Speakers</h2>
+        <div class="cards">
+          <article class="card card--featured">
+            <span class="card__badge">Keynote</span>
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Amina Bello</h3>
+            <p>Building accessible websites</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">David Okoro</h3>
+            <p>Git for teamwork</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Sara Ahmed</h3>
+            <p>CSS layout made simple</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">John Mensah</h3>
+            <p>Your first open source project</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="schedule">
+        <h2>Schedule</h2>
+        <div class="schedule-wrap" tabindex="0" role="region" aria-label="Schedule">
+        <table class="schedule">
+          <caption>DevMeet day plan</caption>
+          <thead>
+            <tr><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Speaker</th></tr>
+          </thead>
+          <tbody>
+              <tr><th scope="row">09:00</th><td>Opening keynote</td><td>Amina Bello</td></tr>
+              <tr><th scope="row">10:00</th><td>Git for teamwork</td><td>David Okoro</td></tr>
+              <tr><th scope="row">11:00</th><td>CSS layout</td><td>Sara Ahmed</td></tr>
+              <tr><th scope="row">12:00</th><td>Lunch break</td><td>Everyone</td></tr>
+              <tr><th scope="row">13:00</th><td>Open source</td><td>John Mensah</td></tr>
+              <tr><th scope="row">14:00</th><td>Workshop</td><td>All speakers</td></tr>
+              <tr><th scope="row">16:00</th><td>Closing</td><td>DevMeet team</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+    </main>
+
+    <aside class="page__sidebar">
+      <h2>Venue</h2>
+      <p>Tech Hub, Main Hall</p>
+      <address>12 Innovation Road</address>
+    </aside>
+
+    <footer class="page__footer">
+      <p>&copy; 2026 DevMeet</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | DevMeet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <header class="page__header">
+      <nav class="nav" aria-label="Main">
+        <a class="nav__link" href="index.html#about">About</a>
+        <a class="nav__link" href="index.html#speakers">Speakers</a>
+        <a class="nav__link" href="index.html#schedule">Schedule</a>
+      </nav>
+    </header>
+  <main>
+    <h1>Register</h1>
+    <p><a href="index.html">Back to DevMeet</a></p>
+    <form class="form">
+      <label class="form__label form__label--required" for="name">Name</label>
+      <input class="form__input" type="text" id="name" name="name" required>
+
+      <label class="form__label form__label--required" for="email">Email</label>
+      <input class="form__input" type="email" id="email" name="email" required>
+
+      <label class="form__label" for="ticket">Ticket type</label>
+      <select class="form__input" id="ticket" name="ticket">
+        <option value="student">Student</option>
+        <option value="standard">Standard</option>
+        <option value="vip">VIP</option>
+      </select>
+
+      <div class="form__actions">
+        <button class="button" type="submit">Register</button>
+        <button class="button" type="reset">Cancel</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
